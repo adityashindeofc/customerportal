@@ -1,0 +1,107 @@
+{
+  "ICC Tech Park (Plot A)": {
+    "x": 31.9,
+    "y": 47.7,
+    "zoom": 1.04,
+    "fixed": true
+  },
+  "The Pavillion (Plot B-IT Tower)": {
+    "x": 28.3,
+    "y": 9.1,
+    "zoom": 1,
+    "fixed": true
+  },
+  "ICC Trade Tower (Plot C)": {
+    "x": 50,
+    "y": 54.1,
+    "zoom": 1,
+    "fixed": true
+  },
+  "Business Bay": {
+    "x": 19.9,
+    "y": 78.2,
+    "zoom": 1.04,
+    "fixed": true
+  },
+  "Panchshil Tech Park, Hinjewadi": {
+    "photo": false
+  },
+  "Eon Free Zone I": {
+    "x": 50,
+    "y": 57.2,
+    "zoom": 1,
+    "fixed": true
+  },
+  "Eon Free Zone II": {
+    "x": 50,
+    "y": 74.8,
+    "zoom": 1,
+    "fixed": true
+  },
+  "Panchshil Business Park West": {
+    "x": 50,
+    "y": 43.6,
+    "zoom": 1,
+    "fixed": true
+  },
+  "Emerson Innovation Center": {
+    "x": 50,
+    "y": 54.1,
+    "zoom": 1,
+    "fixed": true
+  },
+  "Panchshil Tech Park, University Road": {
+    "x": 50,
+    "y": 11.9,
+    "zoom": 1,
+    "fixed": true
+  },
+  "World Trade Center": {
+    "x": 50,
+    "y": 58.6,
+    "zoom": 1,
+    "fixed": true
+  },
+  "Vantage": {
+    "x": 50,
+    "y": 94,
+    "zoom": 1,
+    "fixed": true
+  },
+  "Tech Park One": {
+    "x": 50,
+    "y": 90.6,
+    "zoom": 1,
+    "fixed": true
+  },
+  "Panchshil Business Park, East": {
+    "x": 50,
+    "y": 42.8,
+    "zoom": 1,
+    "fixed": true
+  },
+  "Quadra I": {
+    "x": 50,
+    "y": 54.8,
+    "zoom": 1,
+    "fixed": true
+  },
+  "Panchshil Avenue": {
+    "x": 50,
+    "y": 100,
+    "zoom": 1,
+    "fixed": true
+  },
+  "Panchshil Business Hub": {
+    "x": 50,
+    "y": 8,
+    "zoom": 1,
+    "fixed": true
+  },
+  "Eon West II": {
+    "x": 50,
+    "y": 82.8,
+    "zoom": 1,
+    "fixed": true
+  }
+}
